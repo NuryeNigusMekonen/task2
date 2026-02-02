@@ -1,0 +1,8 @@
+Using preset: nature
+Generating with veo...
+[16:01:57] INFO     🎬 Veo: Generating video (16:9)                                      veo.py:101
+           ERROR    Veo generation failed: module 'google.genai.types' has no attribute  veo.py:176
+                    'GenerateVideoConfig'                                                          
+
+❌ Failed!
+   Error: module 'google.genai.types' has no attribute 'GenerateVideoConfig'

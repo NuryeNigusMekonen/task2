@@ -1,0 +1,18 @@
+                                                                                                   
+ Usage: ai-content music [OPTIONS]                                                                 
+                                                                                                   
+ Generate music with AI.                                                                           
+                                                                                                   
+╭─ Options ───────────────────────────────────────────────────────────────────────────────────────╮
+│ *  --prompt         -p      TEXT     Music style prompt [required]                              │
+│    --provider               TEXT     Provider: lyria, minimax [default: lyria]                  │
+│    --style          -s      TEXT     Preset style name                                          │
+│    --duration       -d      INTEGER  Duration in seconds [default: 30]                          │
+│    --bpm                    INTEGER  Beats per minute [default: 120]                            │
+│    --lyrics         -l      PATH     Lyrics file                                                │
+│    --reference-url  -r      TEXT     Reference audio URL for style transfer (MiniMax only)      │
+│    --output         -o      PATH     Output file                                                │
+│    --force          -f               Force generation even if duplicate exists                  │
+│    --help                            Show this message and exit.                                │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────╯
+

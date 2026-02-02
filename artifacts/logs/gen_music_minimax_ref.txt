@@ -1,0 +1,1 @@
+Lyrics file not found: artifacts/lyrics/song.txt

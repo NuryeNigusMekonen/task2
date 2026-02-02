@@ -1,0 +1,15 @@
+Using preset: nature
+Generating with veo...
+[16:15:10] INFO     🎬 Veo: Generating video (16:9)                                      veo.py:101
+[16:15:11] INFO     HTTP Request: POST                                              _client.py:1740
+                    https://generativelanguage.googleapis.com/v1beta/models/veo-3.1                
+                    -generate-preview:predictLongRunning "HTTP/1.1 400 Bad Request"                
+           ERROR    Veo generation failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, veo.py:177
+                    'message': 'The number value for `durationSeconds` is out of bound.            
+                    Please provide a value between 4 and 8, inclusive.', 'status':                 
+                    'INVALID_ARGUMENT'}}                                                           
+
+❌ Failed!
+   Error: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The number value for 
+`durationSeconds` is out of bound. Please provide a value between 4 and 8, inclusive.', 'status': 
+'INVALID_ARGUMENT'}}

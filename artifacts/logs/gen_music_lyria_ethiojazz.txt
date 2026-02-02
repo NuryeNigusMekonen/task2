@@ -1,0 +1,14 @@
+Using preset: ethiopian-jazz
+Generating with lyria...
+[16:55:29] INFO     🎵 Lyria: Generating 30s at 85 BPM                                 lyria.py:97
+/home/nurye/Desktop/TRP1/week0/task2/trp1-ai-artist/src/ai_content/providers/google/lyria.py:127: ExperimentalWarning: Realtime music generation is experimental and may change in future versions.
+  async with client.aio.live.music.connect(model=self.settings.music_model) as session:
+[16:55:31] INFO     b'{\n  "setupComplete": {}\n}\n'                             live_music.py:188
+           INFO        ✓ Connection established                                       lyria.py:128
+           INFO        ✓ Prompt configured                                            lyria.py:137
+           INFO        ✓ Config set (BPM=85)                                          lyria.py:146
+           INFO        ▶ Streaming for 30s...                                         lyria.py:150
+[16:56:01] INFO        ⏸ Stopping... (0 chunks received)                              lyria.py:156
+
+❌ Failed!
+   Error: No audio data received

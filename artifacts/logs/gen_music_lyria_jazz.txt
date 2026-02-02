@@ -1,0 +1,18 @@
+Using preset: jazz
+Generating with lyria...
+[15:59:37] INFO     🎵 Lyria: Generating 30s at 95 BPM                                  lyria.py:97
+/home/nurye/Desktop/TRP1/week0/task2/trp1-ai-artist/src/ai_content/providers/google/lyria.py:127: ExperimentalWarning: Realtime music generation is experimental and may change in future versions.
+  async with client.aio.live.music.connect(model=self.settings.music_model) as session:
+[15:59:39] INFO     b'{\n  "setupComplete": {}\n}\n'                              live_music.py:188
+           INFO        ✓ Connection established                                        lyria.py:128
+           INFO        ✓ Prompt configured                                             lyria.py:137
+           INFO        ✓ Config set (BPM=95)                                           lyria.py:146
+           INFO        ▶ Streaming for 30s...                                          lyria.py:150
+[16:00:09] INFO        ⏸ Stopping... (14 chunks received)                              lyria.py:156
+           INFO     ✅ Lyria: Saved to exports/lyria_20260202_130009.wav               lyria.py:197
+
+✅ Success!
+   Provider: lyria
+   File: exports/lyria_20260202_130009.wav
+   Size: 5.13 MB
+   Duration: 30s

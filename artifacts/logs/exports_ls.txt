@@ -1,0 +1,2 @@
+total 5.2M
+-rw-rw-r-- 1 nurye nurye 5.2M Feb  2 16:00 lyria_20260202_130009.wav

@@ -1,0 +1,22 @@
+
+Music Presets:
+  • jazz: nostalgic (95 BPM)
+  • blues: soulful (72 BPM)
+  • ethiopian-jazz: mystical (85 BPM)
+  • cinematic: epic (100 BPM)
+  • electronic: euphoric (128 BPM)
+  • ambient: peaceful (60 BPM)
+  • lofi: relaxed (85 BPM)
+  • rnb: sultry (90 BPM)
+  • salsa: fiery (180 BPM)
+  • bachata: romantic (130 BPM)
+  • kizomba: sensual (95 BPM)
+
+Video Presets:
+  • nature: 16:9
+  • urban: 21:9
+  • space: 16:9
+  • abstract: 1:1
+  • ocean: 16:9
+  • fantasy: 21:9
+  • portrait: 9:16

@@ -1,0 +1,13 @@
+Loaded lyrics: 258 characters
+Generating with minimax...
+[16:49:08] INFO     🎵 MiniMax: Generating music                                     minimax.py:68
+[16:49:09] INFO     HTTP Request: POST https://api.aimlapi.com/v2/generate/audio   _client.py:1740
+                    "HTTP/1.1 403 Forbidden"                                                      
+           ERROR    MiniMax generation failed: [aimlapi] {'name':                   minimax.py:149
+                    'ForbiddenException', 'message': 'Complete verification to                    
+                    using the API https://aimlapi.com/app/verification', 'data':                  
+                    {'kind': 'err_unverified_card'}}                                              
+
+❌ Failed!
+   Error:  {'name': 'ForbiddenException', 'message': 'Complete verification to using the API 
+https://aimlapi.com/app/verification', 'data': {'kind': 'err_unverified_card'}}

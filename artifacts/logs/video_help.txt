@@ -1,0 +1,16 @@
+                                                                                                   
+ Usage: ai-content video [OPTIONS]                                                                 
+                                                                                                   
+ Generate video with AI.                                                                           
+                                                                                                   
+╭─ Options ───────────────────────────────────────────────────────────────────────────────────────╮
+│ *  --prompt    -p      TEXT     Scene description [required]                                    │
+│    --provider          TEXT     Provider: veo, kling [default: veo]                             │
+│    --style     -s      TEXT     Preset style name                                               │
+│    --aspect    -a      TEXT     Aspect ratio [default: 16:9]                                    │
+│    --duration  -d      INTEGER  Duration in seconds [default: 5]                                │
+│    --image     -i      PATH     First frame image                                               │
+│    --output    -o      PATH     Output file                                                     │
+│    --help                       Show this message and exit.                                     │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────╯
+

@@ -1,0 +1,24 @@
+                                                                                        
+ Usage: ai-content [OPTIONS] COMMAND [ARGS]...                                          
+                                                                                        
+ AI Content Generation CLI                                                              
+                                                                                        
+╭─ Options ────────────────────────────────────────────────────────────────────────────╮
+│ --verbose             -v            Enable debug logging                             │
+│ --config              -c      PATH  Config file path                                 │
+│ --install-completion                Install completion for the current shell.        │
+│ --show-completion                   Show completion for the current shell, to copy   │
+│                                     it or customize the installation.                │
+│ --help                              Show this message and exit.                      │
+╰──────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Commands ───────────────────────────────────────────────────────────────────────────╮
+│ music           Generate music with AI.                                              │
+│ video           Generate video with AI.                                              │
+│ list-providers  List all available providers.                                        │
+│ list-presets    List all available presets.                                          │
+│ music-status    Check MiniMax music generation status and optionally download.       │
+│ jobs            List tracked generation jobs.                                        │
+│ jobs-stats      Show job statistics summary.                                         │
+│ jobs-sync       Sync status for pending jobs from the API.                           │
+╰──────────────────────────────────────────────────────────────────────────────────────╯
+

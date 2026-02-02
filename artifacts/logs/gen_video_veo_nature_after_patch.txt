@@ -1,0 +1,70 @@
+Using preset: nature
+Generating with veo...
+[16:39:54] INFO     🎬 Veo: Generating video (16:9)                                       veo.py:83
+[16:39:55] INFO     HTTP Request: POST                                              _client.py:1740
+                    https://generativelanguage.googleapis.com/v1beta/models/veo-3.1                
+                    -generate-preview:predictLongRunning "HTTP/1.1 429 Too Many                    
+                    Requests"                                                                      
+           ERROR    Veo generation failed (attempt 1/4): 429 RESOURCE_EXHAUSTED.         veo.py:178
+                    {'error': {'code': 429, 'message': 'You exceeded your current quota,           
+                    please check your plan and billing details. For more information on            
+                    this error, head to:                                                           
+                    https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your             
+                    current usage, head to: https://ai.dev/rate-limit. ', 'status':                
+                    'RESOURCE_EXHAUSTED', 'details': [{'@type':                                    
+                    'type.googleapis.com/google.rpc.Help', 'links': [{'description':               
+                    'Learn more about Gemini API quotas', 'url':                                   
+                    'https://ai.google.dev/gemini-api/docs/rate-limits'}]}]}}                      
+           INFO     Retrying in 5s...                                                    veo.py:184
+[16:40:01] INFO     HTTP Request: POST                                              _client.py:1740
+                    https://generativelanguage.googleapis.com/v1beta/models/veo-3.1                
+                    -generate-preview:predictLongRunning "HTTP/1.1 429 Too Many                    
+                    Requests"                                                                      
+           ERROR    Veo generation failed (attempt 2/4): 429 RESOURCE_EXHAUSTED.         veo.py:178
+                    {'error': {'code': 429, 'message': 'You exceeded your current quota,           
+                    please check your plan and billing details. For more information on            
+                    this error, head to:                                                           
+                    https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your             
+                    current usage, head to: https://ai.dev/rate-limit. ', 'status':                
+                    'RESOURCE_EXHAUSTED', 'details': [{'@type':                                    
+                    'type.googleapis.com/google.rpc.Help', 'links': [{'description':               
+                    'Learn more about Gemini API quotas', 'url':                                   
+                    'https://ai.google.dev/gemini-api/docs/rate-limits'}]}]}}                      
+           INFO     Retrying in 10s...                                                   veo.py:184
+[16:40:12] INFO     HTTP Request: POST                                              _client.py:1740
+                    https://generativelanguage.googleapis.com/v1beta/models/veo-3.1                
+                    -generate-preview:predictLongRunning "HTTP/1.1 429 Too Many                    
+                    Requests"                                                                      
+           ERROR    Veo generation failed (attempt 3/4): 429 RESOURCE_EXHAUSTED.         veo.py:178
+                    {'error': {'code': 429, 'message': 'You exceeded your current quota,           
+                    please check your plan and billing details. For more information on            
+                    this error, head to:                                                           
+                    https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your             
+                    current usage, head to: https://ai.dev/rate-limit. ', 'status':                
+                    'RESOURCE_EXHAUSTED', 'details': [{'@type':                                    
+                    'type.googleapis.com/google.rpc.Help', 'links': [{'description':               
+                    'Learn more about Gemini API quotas', 'url':                                   
+                    'https://ai.google.dev/gemini-api/docs/rate-limits'}]}]}}                      
+           INFO     Retrying in 15s...                                                   veo.py:184
+[16:40:28] INFO     HTTP Request: POST                                              _client.py:1740
+                    https://generativelanguage.googleapis.com/v1beta/models/veo-3.1                
+                    -generate-preview:predictLongRunning "HTTP/1.1 429 Too Many                    
+                    Requests"                                                                      
+           ERROR    Veo generation failed (attempt 4/4): 429 RESOURCE_EXHAUSTED.         veo.py:178
+                    {'error': {'code': 429, 'message': 'You exceeded your current quota,           
+                    please check your plan and billing details. For more information on            
+                    this error, head to:                                                           
+                    https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your             
+                    current usage, head to: https://ai.dev/rate-limit. ', 'status':                
+                    'RESOURCE_EXHAUSTED', 'details': [{'@type':                                    
+                    'type.googleapis.com/google.rpc.Help', 'links': [{'description':               
+                    'Learn more about Gemini API quotas', 'url':                                   
+                    'https://ai.google.dev/gemini-api/docs/rate-limits'}]}]}}                      
+
+❌ Failed!
+   Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current 
+quota, please check your plan and billing details. For more information on this error, head to: 
+https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: 
+https://ai.dev/rate-limit. ', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 
+'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API 
+quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}]}}
