@@ -71,7 +71,11 @@ htmlcov/
 .nox/
 
 # === Logs & Temp ===
-*.log
+artifacts/*
+!artifacts/logs/
+!artifacts/logs/**
+!artifacts/lyrics/
+!artifacts/lyrics/**
 logs/
 tmp/
 temp/
